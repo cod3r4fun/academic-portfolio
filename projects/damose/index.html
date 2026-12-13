@@ -222,6 +222,22 @@ th { background: var(--paper); }
   .figure-controls input[type="range"] { min-height: 2.75rem; }
   .dial-controls { grid-row: 1; }
 }
+
+.additional-figure { margin-top: 1rem; }
+.additional-figure .figure-title { margin-bottom: .65rem; }
+.figure-control-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; margin-bottom: .85rem; }
+.chart-choice { display: grid; min-width: 0; gap: .3rem; font-size: .875rem; font-weight: 700; }
+.chart-choice select { width: 100%; min-width: 0; font-size: 1rem; }
+.gini-choice { margin-bottom: .55rem; }
+.report-viewer > summary { font-size: 1rem; }
+.report-viewer[open] > summary { margin-bottom: .65rem; }
+.report-figure img { display: block; width: 100%; max-height: 47rem; object-fit: contain; border: 1px solid var(--line); border-radius: .35rem; }
+.report-figure img[src] { min-height: 12rem; }
+.report-figure figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1rem; margin-top: .65rem; }
+@media (max-width: 30rem) {
+  .figure-control-grid { grid-template-columns: 1fr; }
+  .report-figure img { max-height: 30rem; }
+}
 </style>
 </head>
 <body>
@@ -282,14 +298,15 @@ th { background: var(--paper); }
       <div>
         <p data-text="contactIntro">I welcome conversations about computational social science and research collaborations.</p>
         <div class="actions">
-          <a class="button light" href="https://github.com/cod3r4fun">GitHub</a>
+          <a class="button light" href="mailto:dellanegra.2211257@studenti.uniroma1.it" data-text="sendEmail">Send an email</a>
+          <a class="text-link" href="https://github.com/cod3r4fun">GitHub</a>
           <a class="text-link" href="https://arxiv.org/abs/2605.04371">arXiv</a>
         </div>
       </div>
     </div>
   </footer>
   
-  <script>const { languages, copy } = {"languages":["en","it","es"],"copy":{"aboutNav":["About","Chi sono","Sobre mí"],"architecture":["The Java 21 application uses a model–view–controller architecture. It separates feed downloads, schedule parsing and vehicle-position estimates from the map interface.","L’applicazione usa Java 21 e un’architettura model–view–controller. Il download dei feed, la lettura degli orari e la stima delle posizioni sono separati dall’interfaccia della mappa.","La aplicación usa Java 21 y una arquitectura modelo–vista–controlador. La descarga de datos, la lectura de horarios y la estimación de posiciones se separan de la interfaz del mapa."],"architectureTitle":["Application architecture","Architettura dell’applicazione","Arquitectura de la aplicación"],"contactIntro":["I welcome conversations about computational social science and research collaborations.","Mi fa piacere confrontarmi su scienze sociali computazionali e collaborazioni di ricerca.","Me interesa conversar sobre ciencias sociales computacionales y posibles colaboraciones de investigación."],"contactNav":["Contact","Contatti","Contacto"],"contactTitle":["Get in touch","Scrivimi","Ponte en contacto"],"damoseName":["Damose","Damose","Damose"],"feedNote":["Live coverage depends on the availability of the transport operators’ feeds.","La copertura in tempo reale dipende dalla disponibilità dei feed degli operatori.","La cobertura en tiempo real depende de la disponibilidad de los datos de los operadores."],"language":["Site language","Lingua del sito","Idioma del sitio"],"liveData":["The Swing interface uses JXMapViewer2 to display routes, stops and vehicle positions. Damose reads the routes and schedules from static GTFS and uses GTFS-Realtime for positions when a live feed is available. If the connection drops, it estimates positions from the scheduled trips and stops.","L’interfaccia Swing mostra linee, fermate e posizioni dei mezzi con JXMapViewer2. Damose legge linee e orari dal GTFS statico e usa GTFS-Realtime per le posizioni quando è disponibile un feed in tempo reale. Se la connessione cade, stima le posizioni dagli orari delle corse e dalle fermate.","La interfaz Swing muestra líneas, paradas y posiciones con JXMapViewer2. Damose lee las líneas y los horarios desde GTFS estático y usa GTFS-Realtime para las posiciones cuando hay un servicio en tiempo real disponible. Si se pierde la conexión, estima las posiciones a partir de los horarios y las paradas."],"liveDataTitle":["From live feeds to a map","Dai feed in tempo reale alla mappa","De los datos en tiempo real al mapa"],"navigation":["Main navigation","Navigazione principale","Navegación principal"],"projectKind":["Real-time transit tracker","Trasporto pubblico in tempo reale","Transporte público en tiempo real"],"projectLead":["I built Damose in my first year at university to explore how a Java application can process and display live data.","Ho sviluppato Damose al primo anno di università per capire come un’applicazione Java possa elaborare e mostrare dati in tempo reale.","Desarrollé Damose durante mi primer año de universidad para explorar cómo una aplicación Java puede procesar y mostrar datos en tiempo real."],"projectsNav":["Projects","Progetti","Proyectos"],"readBuildGuide":["Project documentation","Documentazione del progetto","Documentación del proyecto"],"repository":["View repository","Vedi il repository","Ver repositorio"],"researchNav":["Research","Ricerca","Investigación"],"skip":["Skip to content","Vai al contenuto","Ir al contenido"]}};
+  <script>const { languages, copy } = {"languages":["en","it","es"],"copy":{"aboutNav":["About","Chi sono","Sobre mí"],"architecture":["The Java 21 application uses a model–view–controller architecture. It separates feed downloads, schedule parsing and vehicle-position estimates from the map interface.","L’applicazione usa Java 21 e un’architettura model–view–controller. Il download dei feed, la lettura degli orari e la stima delle posizioni sono separati dall’interfaccia della mappa.","La aplicación usa Java 21 y una arquitectura modelo–vista–controlador. La descarga de datos, la lectura de horarios y la estimación de posiciones se separan de la interfaz del mapa."],"architectureTitle":["Application architecture","Architettura dell’applicazione","Arquitectura de la aplicación"],"contactIntro":["I welcome conversations about computational social science and research collaborations.","Mi fa piacere confrontarmi su scienze sociali computazionali e collaborazioni di ricerca.","Me interesa conversar sobre ciencias sociales computacionales y posibles colaboraciones de investigación."],"contactNav":["Contact","Contatti","Contacto"],"contactTitle":["Get in touch","Scrivimi","Ponte en contacto"],"damoseName":["Damose","Damose","Damose"],"feedNote":["Live coverage depends on the availability of the transport operators’ feeds.","La copertura in tempo reale dipende dalla disponibilità dei feed degli operatori.","La cobertura en tiempo real depende de la disponibilidad de los datos de los operadores."],"language":["Site language","Lingua del sito","Idioma del sitio"],"liveData":["The Swing interface uses JXMapViewer2 to display routes, stops and vehicle positions. Damose reads the routes and schedules from static GTFS and uses GTFS-Realtime for positions when a live feed is available. If the connection drops, it estimates positions from the scheduled trips and stops.","L’interfaccia Swing mostra linee, fermate e posizioni dei mezzi con JXMapViewer2. Damose legge linee e orari dal GTFS statico e usa GTFS-Realtime per le posizioni quando è disponibile un feed in tempo reale. Se la connessione cade, stima le posizioni dagli orari delle corse e dalle fermate.","La interfaz Swing muestra líneas, paradas y posiciones con JXMapViewer2. Damose lee las líneas y los horarios desde GTFS estático y usa GTFS-Realtime para las posiciones cuando hay un servicio en tiempo real disponible. Si se pierde la conexión, estima las posiciones a partir de los horarios y las paradas."],"liveDataTitle":["From live feeds to a map","Dai feed in tempo reale alla mappa","De los datos en tiempo real al mapa"],"navigation":["Main navigation","Navigazione principale","Navegación principal"],"projectKind":["Real-time transit tracker","Trasporto pubblico in tempo reale","Transporte público en tiempo real"],"projectLead":["I built Damose in my first year at university to explore how a Java application can process and display live data.","Ho sviluppato Damose al primo anno di università per capire come un’applicazione Java possa elaborare e mostrare dati in tempo reale.","Desarrollé Damose durante mi primer año de universidad para explorar cómo una aplicación Java puede procesar y mostrar datos en tiempo real."],"projectsNav":["Projects","Progetti","Proyectos"],"readBuildGuide":["Project documentation","Documentazione del progetto","Documentación del proyecto"],"repository":["View repository","Vedi il repository","Ver repositorio"],"researchNav":["Research","Ricerca","Investigación"],"sendEmail":["Send an email","Invia un’email","Enviar un correo"],"skip":["Skip to content","Vai al contenuto","Ir al contenido"]}};
 const $ = (id) => document.getElementById(id);
 const page = document.documentElement.dataset;
 const rootUrl = new URL(page.root, location.href);
@@ -357,7 +374,7 @@ const legacyLinks = {
 };
 for (const hash of [
   '#reddit-research', '#reddit-methods', '#reddit-pipeline', '#reddit-circadian',
-  '#reddit-edge-cases', '#culture', '#reddit-globalization', '#traffic',
+  '#reddit-edge-cases', '#culture', '#reddit-globalization', '#traffic', '#data-availability',
 ]) {
   legacyLinks[hash] = 'research/reddit/' + hash;
 }
